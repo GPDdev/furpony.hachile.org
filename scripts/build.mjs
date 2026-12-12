@@ -53,7 +53,7 @@ function header(lang, slug) {
 }
 function footer(lang) {
   const t = text[lang];
-  return `<footer class="footer wrap"><span>© 2026 Furpony Institute / ${t.footer}</span><div class="footer-links"><a href="https://home.hachile.org/">${t.home}</a><a href="https://site.hachile.org/">${t.project}</a><a href="${route(lang)}feed.xml">${t.feed}</a></div></footer>`;
+  return `<footer class="footer wrap"><span>© 2026 Furpony Institute / ${t.footer}</span><div class="footer-links"><a href="https://site.hachile.org/terms/${lang === 'zh' ? '' : 'en/'}#works">${lang === 'zh' ? '投稿、版权与隐私' : lang === 'de' ? 'Rechte und Datenschutz (EN)' : 'Submissions, rights and privacy'}</a><a href="https://home.hachile.org/">${t.home}</a><a href="https://site.hachile.org/">${t.project}</a><a href="${route(lang)}feed.xml">${t.feed}</a></div></footer>`;
 }
 function submission(lang) {
   const t = text[lang];
